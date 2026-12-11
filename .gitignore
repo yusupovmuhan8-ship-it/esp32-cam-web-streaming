@@ -1,0 +1,9 @@
+# Arduino / PlatformIO build output
+build/
+.pio/
+*.bin
+*.elf
+# Local secrets (if you move Wi-Fi credentials to a separate file)
+secrets.h
+# OS
+.DS_Store
